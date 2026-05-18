@@ -261,11 +261,6 @@ int readBinary(Route arr[], int maxSize, const string& filename) {
 }
 
 // ======= ТЕКСТОВЫЙ ФАЙЛ =======
-// Формат файла carriages.txt — каждая строка: ИмяМаршрута КоличествоВагонов
-// Пример:
-//   Сапсан 99
-//   Ласточка 77
-// Имена БЕЗ пробелов. Файл должен быть сохранён в кодировке UTF-8.
 
 void writeCarriagesToText(const Route arr[], int size, const string& filename) {
     ofstream fout(filename);
